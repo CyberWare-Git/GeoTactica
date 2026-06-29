@@ -1,0 +1,6 @@
+{
+    "workbench.list.horizontalScrolling": true,
+    "editor.scrollbar.horizontal": "visible",
+    "editor.scrollPredominantAxis": false,
+    "editor.stickyScroll.scrollWithEditor": false
+}

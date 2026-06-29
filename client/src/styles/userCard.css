@@ -1,0 +1,69 @@
+.userCard{
+    /* display: flex;
+    flex-direction: column; */
+    background-color: var(--secondary-color);
+    width: 16.6vw;
+    /* height: 100vh; */
+    overflow-y: auto;
+    /* position: sticky; */
+    /* left: 0; */
+    /* align-items: center;
+    align-content: center;
+    justify-content: flex-start; */
+}
+
+.user{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    border-bottom: solid #666666 2px;
+    border-bottom-right-radius: 50pt;
+    border-bottom-left-radius: 50pt;
+}
+
+.user > img {
+    width: 50%;
+    height: auto;
+    margin-top: 50pt;
+    border-radius: 100pt;
+    border: solid 2px var(--primary-color);
+    filter: drop-shadow(0 0 10px rgb(103, 103, 103));
+    margin-bottom: 10pt;
+}
+
+.userInfo {
+    width: 100%;
+    padding: 10pt;
+    display: flex;
+    flex-direction: column;
+}
+
+.progressBar {
+    width: 90%;
+    background-color: var(--secondary-accent-color);
+    align-self: center;
+    border: solid 1px black;
+    border-radius: 25pt;
+    overflow: hidden;
+    font-size: smaller;
+    margin-bottom: 10pt;
+    min-height: 10px;
+}
+
+.slider {
+    /* width: 30%; */
+    background-color: var(--primary-color);
+    text-align: center;
+    color: var(--secondary-color);
+    padding: 0;
+    height: 100%;
+    z-index: -1;
+}
+
+.subLabel {
+    font-size: 10pt;
+    align-self: center;
+}

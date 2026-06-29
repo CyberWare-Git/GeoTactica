@@ -1,0 +1,69 @@
+.battles{
+    display: flex;
+    flex-direction: column;
+    margin: 5%;
+    margin-bottom: 0;
+    text-align: center;
+    width: 90%;
+    border: 2px solid var(--foreground);
+    border-radius: 25pt;
+    align-items: center;
+    align-content: center;
+}
+
+.battle{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    justify-items: center;
+    justify-content: center;
+}
+
+.battlesButtons{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    flex-direction: row;
+    width: 90%;
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+
+.allBattlesButton{
+    justify-self: left;
+    border: 1px solid var(--foreground);
+    background: var(--primary-color);
+    color: var(--foreground);
+    border-radius: 25pt;
+    margin-right: 20px;
+    padding: 5px;
+}
+
+.pastBattlesButton{
+    justify-self: right;
+    border: 1px solid var(--foreground);
+    background: var(--primary-color);
+    color: var(--foreground);
+    border-radius: 25pt;
+    margin-right: 20px;
+    padding: 5px;
+}
+
+.pastBattlesButton:hover{
+    background-color: var(--secondary-color);
+    color: whitesmoke;
+}
+
+.pastBattlesButton:focus{
+    background-color: var(--secondary-color);
+    color: whitesmoke;
+}
+
+.allBattlesButton:hover{
+    background-color: var(--secondary-color);
+    color: whitesmoke;
+}
+
+.allBattlesButton:focus{
+    background-color: var(--secondary-color);
+    color: whitesmoke;
+}

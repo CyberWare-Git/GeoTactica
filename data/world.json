@@ -1,0 +1,1284 @@
+{
+    "africa": [
+        {
+            "name": "Algeria",
+            "capital": "DZ16",
+            "tag": "ALG",
+            "regions": [
+                {
+                    "name": "Adrar",
+                    "capital": "Adrar",
+                    "id": "ALG01"
+                },
+                {
+                    "name": "Chlef",
+                    "capital": "Chlef",
+                    "id": "ALG02"
+                },
+                {
+                    "name": "Laghouat",
+                    "capital": "Laghouat",
+                    "id": "ALG03"
+                },
+                {
+                    "name": "Oum El Bouaghi",
+                    "capital": "Oum El Bouaghi",
+                    "id": "ALG04"
+                },
+                {
+                    "name": "Batna",
+                    "capital": "Batna",
+                    "id": "ALG05"
+                },
+                {
+                    "name": "Béjaïa",
+                    "capital": "Béjaïa",
+                    "id": "ALG06"
+                },
+                {
+                    "name": "Biskra",
+                    "capital": "Biskra",
+                    "id": "ALG07"
+                },
+                {
+                    "name": "Béchar",
+                    "capital": "Béchar",
+                    "id": "ALG08"
+                },
+                {
+                    "name": "Blida",
+                    "capital": "Blida",
+                    "id": "ALG09"
+                },
+                {
+                    "name": "Bouira",
+                    "capital": "Bouira",
+                    "id": "ALG10"
+                },
+                {
+                    "name": "Tamanrasset",
+                    "capital": "Tamanrasset",
+                    "id": "ALG11"
+                },
+                {
+                    "name": "Tébessa",
+                    "capital": "Tébessa",
+                    "id": "ALG12"
+                },
+                {
+                    "name": "Tlemcen",
+                    "capital": "Tlemcen",
+                    "id": "ALG13"
+                },
+                {
+                    "name": "Tiaret",
+                    "capital": "Tiaret",
+                    "id": "ALG14"
+                },
+                {
+                    "name": "Tizi Ouzou",
+                    "capital": "Tizi Ouzou",
+                    "id": "ALG15"
+                },
+                {
+                    "name": "Algiers",
+                    "capital": "Algiers",
+                    "id": "ALG16"
+                },
+                {
+                    "name": "Djelfa",
+                    "capital": "Djelfa",
+                    "id": "ALG17"
+                },
+                {
+                    "name": "Jijel",
+                    "capital": "Jijel",
+                    "id": "ALG18"
+                },
+                {
+                    "name": "Sétif",
+                    "capital": "Sétif",
+                    "id": "ALG19"
+                },
+                {
+                    "name": "Saïda",
+                    "capital": "Saïda",
+                    "id": "ALG20"
+                },
+                {
+                    "name": "Skikda",
+                    "capital": "Skikda",
+                    "id": "ALG21"
+                },
+                {
+                    "name": "Sidi Bel Abbès",
+                    "capital": "Sidi Bel Abbès",
+                    "id": "ALG22"
+                },
+                {
+                    "name": "Annaba",
+                    "capital": "Annaba",
+                    "id": "ALG23"
+                },
+                {
+                    "name": "Guelma",
+                    "capital": "Guelma",
+                    "id": "ALG24"
+                },
+                {
+                    "name": "Constantine",
+                    "capital": "Constantine",
+                    "id": "ALG25"
+                },
+                {
+                    "name": "Médéa",
+                    "capital": "Médéa",
+                    "id": "ALG26"
+                },
+                {
+                    "name": "Mostaganem",
+                    "capital": "Mostaganem",
+                    "id": "ALG27"
+                },
+                {
+                    "name": "M'Sila",
+                    "capital": "M'Sila",
+                    "id": "ALG28"
+                },
+                {
+                    "name": "Mascara",
+                    "capital": "Mascara",
+                    "id": "ALG29"
+                },
+                {
+                    "name": "Ouargla",
+                    "capital": "Ouargla",
+                    "id": "ALG30"
+                },
+                {
+                    "name": "Oran",
+                    "capital": "Oran",
+                    "id": "ALG31"
+                },
+                {
+                    "name": "El Bayadh",
+                    "capital": "El Bayadh",
+                    "id": "ALG32"
+                },
+                {
+                    "name": "Illizi",
+                    "capital": "Illizi",
+                    "id": "ALG33"
+                },
+                {
+                    "name": "Bordj Bou Arréridj",
+                    "capital": "Bordj Bou Arréridj",
+                    "id": "ALG34"
+                },
+                {
+                    "name": "Boumerdès",
+                    "capital": "Boumerdès",
+                    "id": "ALG35"
+                },
+                {
+                    "name": "El Tarf",
+                    "capital": "El Tarf",
+                    "id": "ALG36"
+                },
+                {
+                    "name": "Tindouf",
+                    "capital": "Tindouf",
+                    "id": "ALG37"
+                },
+                {
+                    "name": "Tissemsilt",
+                    "capital": "Tissemsilt",
+                    "id": "ALG38"
+                },
+                {
+                    "name": "El Oued",
+                    "capital": "El Oued",
+                    "id": "ALG39"
+                },
+                {
+                    "name": "Khenchela",
+                    "capital": "Khenchela",
+                    "id": "ALG40"
+                },
+                {
+                    "name": "Souk Ahras",
+                    "capital": "Souk Ahras",
+                    "id": "ALG41"
+                },
+                {
+                    "name": "Tipaza",
+                    "capital": "Tipaza",
+                    "id": "ALG42"
+                },
+                {
+                    "name": "Mila",
+                    "capital": "Mila",
+                    "id": "ALG43"
+                },
+                {
+                    "name": "Aïn Defla",
+                    "capital": "Aïn Defla",
+                    "id": "ALG44"
+                },
+                {
+                    "name": "Naama",
+                    "capital": "Naama",
+                    "id": "ALG45"
+                },
+                {
+                    "name": "Aïn Témouchent",
+                    "capital": "Aïn Témouchent",
+                    "id": "ALG46"
+                },
+                {
+                    "name": "Ghardaïa",
+                    "capital": "Ghardaïa",
+                    "id": "ALG47"
+                },
+                {
+                    "name": "Relizane",
+                    "capital": "Relizane",
+                    "id": "ALG48"
+                },
+                {
+                    "name": "Timimoun",
+                    "capital": "Timimoun",
+                    "id": "ALG49"
+                },
+                {
+                    "name": "Bordj Badji Mokhtar",
+                    "capital": "Bordj Badji Mokhtar",
+                    "id": "ALG50"
+                },
+                {
+                    "name": "Ouled Djellal",
+                    "capital": "Ouled Djellal",
+                    "id": "ALG51"
+                },
+                {
+                    "name": "Béni Abbès",
+                    "capital": "Béni Abbès",
+                    "id": "ALG52"
+                },
+                {
+                    "name": "In Salah",
+                    "capital": "In Salah",
+                    "id": "ALG53"
+                },
+                {
+                    "name": "In Guezzam",
+                    "capital": "In Guezzam",
+                    "id": "ALG54"
+                },
+                {
+                    "name": "Touggourt",
+                    "capital": "Touggourt",
+                    "id": "ALG55"
+                },
+                {
+                    "name": "Djanet",
+                    "capital": "Djanet",
+                    "id": "ALG56"
+                },
+                {
+                    "name": "El M'Ghair",
+                    "capital": "El M'Ghair",
+                    "id": "ALG57"
+                },
+                {
+                    "name": "El Menia",
+                    "capital": "El Menia",
+                    "id": "ALG58"
+                }
+            ]
+        },
+        {
+            "name": "Angola",
+            "capital": "AO11",
+            "tag": "ANG",
+            "regions": [
+                {
+                    "name": "Bengo",
+                    "capital": "Caxito",
+                    "id": "ANG01"
+                },
+                {
+                    "name": "Benguela",
+                    "capital": "Benguela",
+                    "id": "ANG02"
+                },
+                {
+                    "name": "Bié",
+                    "capital": "Kuito",
+                    "id": "ANG03"
+                },
+                {
+                    "name": "Cabinda",
+                    "capital": "Cabinda",
+                    "id": "ANG04"
+                },
+                {
+                    "name": "Cuando",
+                    "capital": "Mavinga",
+                    "id": "ANG05"
+                },
+                {
+                    "name": "Cubango",
+                    "capital": "Menongue",
+                    "id": "ANG06"
+                },
+                {
+                    "name": "Cuanza Norte",
+                    "capital": "Ndalatando",
+                    "id": "ANG07"
+                },
+                {
+                    "name": "Cuanza Sul",
+                    "capital": "Sumbe",
+                    "id": "ANG08"
+                },
+                {
+                    "name": "Cunene",
+                    "capital": "Ondjiva",
+                    "id": "ANG09"
+                },
+                {
+                    "name": "Huambo",
+                    "capital": "Huambo",
+                    "id": "ANG10"
+                },
+                {
+                    "name": "Huíla",
+                    "capital": "Lubango",
+                    "id": "ANG11"
+                },
+                {
+                    "name": "Icolo e Bengo",
+                    "capital": "Catete",
+                    "id": "ANG12"
+                },
+                {
+                    "name": "Luanda",
+                    "capital": "Luanda",
+                    "id": "ANG13"
+                },
+                {
+                    "name": "Lunda Norte",
+                    "capital": "Dundo",
+                    "id": "ANG14"
+                },
+                {
+                    "name": "Lunda Sul",
+                    "capital": "Saurimo",
+                    "id": "ANG15"
+                },
+                {
+                    "name": "Malanje",
+                    "capital": "Malanje",
+                    "id": "ANG16"
+                },
+                {
+                    "name": "Moxico",
+                    "capital": "Luena",
+                    "id": "ANG17"
+                },
+                {
+                    "name": "Moxico Leste",
+                    "capital": "Cazombo",
+                    "id": "ANG18"
+                },
+                {
+                    "name": "Namibe",
+                    "capital": "Moçâmedes",
+                    "id": "ANG19"
+                },
+                {
+                    "name": "Uíge",
+                    "capital": "Uíge",
+                    "id": "ANG20"
+                },
+                {
+                    "name": "Zaire",
+                    "capital": "M'banza-Kongo",
+                    "id": "ANG21"
+                }
+            ]
+        }
+    ],
+    "asia": [
+        {
+            "name": "Afghanistan",
+            "capital": "AFG14",
+            "tag": "AFG",
+            "regions": [
+                {
+                    "name": "Badakhshan",
+                    "capital": "Fayzabad",
+                    "id": "AFG01"
+                },
+                {
+                    "name": "Badghis",
+                    "capital": "Qala i Naw",
+                    "id": "AFG02"
+                },
+                {
+                    "name": "Baghlan",
+                    "capital": "Puli Khumri",
+                    "id": "AFG03"
+                },
+                {
+                    "name": "Balkh",
+                    "capital": "Mazar-i-Sharif",
+                    "id": "AFG04"
+                },
+                {
+                    "name": "Bamyan",
+                    "capital": "Bamyan",
+                    "id": "AFG05"
+                },
+                {
+                    "name": "Daykundi",
+                    "capital": "Nili",
+                    "id": "AFG06"
+                },
+                {
+                    "name": "Farah",
+                    "capital": "Farah",
+                    "id": "AFG07"
+                },
+                {
+                    "name": "Faryab",
+                    "capital": "Maymana",
+                    "id": "AFG08"
+                },
+                {
+                    "name": "Ghazni",
+                    "capital": "Ghazni",
+                    "id": "AFG09"
+                },
+                {
+                    "name": "Ghor",
+                    "capital": "Chaghcharan",
+                    "id": "AFG10"
+                },
+                {
+                    "name": "Helmand",
+                    "capital": "Lashkar Gah",
+                    "id": "AFG11"
+                },
+                {
+                    "name": "Herat",
+                    "capital": "Herat",
+                    "id": "AFG12"
+                },
+                {
+                    "name": "Jowzjan",
+                    "capital": "Sheberghan",
+                    "id": "AFG13"
+                },
+                {
+                    "name": "Kabul",
+                    "capital": "Kabul",
+                    "id": "AFG14"
+                },
+                {
+                    "name": "Kandahar",
+                    "capital": "Kandahar",
+                    "id": "AFG15"
+                },
+                {
+                    "name": "Kapisa",
+                    "capital": "Mahmud-i-Raqi",
+                    "id": "AFG16"
+                },
+                {
+                    "name": "Khost",
+                    "capital": "Khost",
+                    "id": "AFG17"
+                },
+                {
+                    "name": "Kunar",
+                    "capital": "Asadabad",
+                    "id": "AFG18"
+                },
+                {
+                    "name": "Laghman",
+                    "capital": "Mehtar Lam",
+                    "id": "AFG19"
+                },
+                {
+                    "name": "Logar",
+                    "capital": "Pul-i-Alam",
+                    "id": "AFG20"
+                },
+                {
+                    "name": "Nangarhar",
+                    "capital": "Jalalabad",
+                    "id": "AFG21"
+                },
+                {
+                    "name": "Nimruz",
+                    "capital": "Zaranj",
+                    "id": "AFG22"
+                },
+                {
+                    "name": "Nuristan",
+                    "capital": "Parun",
+                    "id": "AFG23"
+                },
+                {
+                    "name": "Paktia",
+                    "capital": "Gardez",
+                    "id": "AFG24"
+                },
+                {
+                    "name": "Paktika",
+                    "capital": "Sharana",
+                    "id": "AFG25"
+                },
+                {
+                    "name": "Panjshir",
+                    "capital": "Bazarak",
+                    "id": "AFG26"
+                },
+                {
+                    "name": "Parwan",
+                    "capital": "Charikar",
+                    "id": "AFG27"
+                },
+                {
+                    "name": "Samangan",
+                    "capital": "Aybak",
+                    "id": "AFG28"
+                },
+                {
+                    "name": "Sar-e Pol",
+                    "capital": "Sar-e Pol",
+                    "id": "AFG29"
+                },
+                {
+                    "name": "Takhar",
+                    "capital": "Taloqan",
+                    "id": "AFG30"
+                },
+                {
+                    "name": "Urozgan",
+                    "capital": "Tarinkot",
+                    "id": "AFG31"
+                },
+                {
+                    "name": "Wardak",
+                    "capital": "Maidan Shahr",
+                    "id": "AFG32"
+                },
+                {
+                    "name": "Zabul",
+                    "capital": "Qalat",
+                    "id": "AFG33"
+                }
+            ]
+        },
+        {
+            "name": "Armenia",
+            "capital": "ARM11",
+            "tag": "ARM",
+            "regions": [
+                {
+                    "name": "Aragatsotn",
+                    "capital": "Ashtarak",
+                    "id": "ARM01"
+                },
+                {
+                    "name": "Ararat",
+                    "capital": "Artashat",
+                    "id": "ARM02"
+                },
+                {
+                    "name": "Armavir",
+                    "capital": "Armavir",
+                    "id": "ARM03"
+                },
+                {
+                    "name": "Gegharkunik",
+                    "capital": "Gavar",
+                    "id": "ARM04"
+                },
+                {
+                    "name": "Kotayk",
+                    "capital": "Hrazdan",
+                    "id": "ARM05"
+                },
+                {
+                    "name": "Lori",
+                    "capital": "Vanadzor",
+                    "id": "ARM06"
+                },
+                {
+                    "name": "Shirak",
+                    "capital": "Gyumri",
+                    "id": "ARM07"
+                },
+                {
+                    "name": "Syunik",
+                    "capital": "Kapan",
+                    "id": "ARM08"
+                },
+                {
+                    "name": "Tavush",
+                    "capital": "Ijevan",
+                    "id": "ARM09"
+                },
+                {
+                    "name": "Vayots Dzor",
+                    "capital": "Yeghegnadzor",
+                    "id": "ARM10"
+                },
+                {
+                    "name": "Yerevan",
+                    "capital": "Yerevan",
+                    "id": "ARM11"
+                }
+            ]
+        },
+        {
+            "name": "Azerbaijan",
+            "capital": "AZE21",
+            "tag": "AZE",
+            "regions": [
+                {
+                    "name": "Abşeron",
+                    "capital": "Xırdalan",
+                    "id": "AZE01"
+                },
+                {
+                    "name": "Ağstafa",
+                    "capital": "Ağstafa",
+                    "id": "AZE02"
+                },
+                {
+                    "name": "Ağsu",
+                    "capital": "Ağsu",
+                    "id": "AZE03"
+                },
+                {
+                    "name": "Astara",
+                    "capital": "Astara",
+                    "id": "AZE04"
+                },
+                {
+                    "name": "Bakı",
+                    "capital": "Baku",
+                    "id": "AZE05"
+                },
+                {
+                    "name": "Balakən",
+                    "capital": "Balakən",
+                    "id": "AZE06"
+                },
+                {
+                    "name": "Bərdə",
+                    "capital": "Bərdə",
+                    "id": "AZE07"
+                },
+                {
+                    "name": "Biləsuvar",
+                    "capital": "Biləsuvar",
+                    "id": "AZE08"
+                },
+                {
+                    "name": "Cəbrayıl",
+                    "capital": "Cəbrayıl",
+                    "id": "AZE09"
+                },
+                {
+                    "name": "Cəlilabad",
+                    "capital": "Cəlilabad",
+                    "id": "AZE10"
+                },
+                {
+                    "name": "Daşkəsən",
+                    "capital": "Daşkəsən",
+                    "id": "AZE11"
+                },
+                {
+                    "name": "Füzuli",
+                    "capital": "Füzuli",
+                    "id": "AZE12"
+                },
+                {
+                    "name": "Gədəbəy",
+                    "capital": "Gədəbəy",
+                    "id": "AZE13"
+                },
+                {
+                    "name": "Gəncə",
+                    "capital": "Ganja",
+                    "id": "AZE14"
+                },
+                {
+                    "name": "Göyçay",
+                    "capital": "Göyçay",
+                    "id": "AZE15"
+                },
+                {
+                    "name": "Hacıqabul",
+                    "capital": "Hacıqabul",
+                    "id": "AZE16"
+                },
+                {
+                    "name": "İmişli",
+                    "capital": "İmişli",
+                    "id": "AZE17"
+                },
+                {
+                    "name": "İsmayıllı",
+                    "capital": "İsmayıllı",
+                    "id": "AZE18"
+                },
+                {
+                    "name": "Kəlbəcər",
+                    "capital": "Kəlbəcər",
+                    "id": "AZE19"
+                },
+                {
+                    "name": "Kürdəmir",
+                    "capital": "Kürdəmir",
+                    "id": "AZE20"
+                },
+                {
+                    "name": "Lənkəran",
+                    "capital": "Lənkəran",
+                    "id": "AZE21"
+                },
+                {
+                    "name": "Lerik",
+                    "capital": "Lerik",
+                    "id": "AZE22"
+                },
+                {
+                    "name": "Masallı",
+                    "capital": "Masallı",
+                    "id": "AZE23"
+                },
+                {
+                    "name": "Naftalan",
+                    "capital": "Naftalan",
+                    "id": "AZE24"
+                },
+                {
+                    "name": "Naxçıvan",
+                    "capital": "Naxçıvan",
+                    "id": "AZE25"
+                },
+                {
+                    "name": "Oğuz",
+                    "capital": "Oğuz",
+                    "id": "AZE26"
+                },
+                {
+                    "name": "Qəbələ",
+                    "capital": "Qəbələ",
+                    "id": "AZE27"
+                },
+                {
+                    "name": "Qax",
+                    "capital": "Qax",
+                    "id": "AZE28"
+                },
+                {
+                    "name": "Qazax",
+                    "capital": "Qazax",
+                    "id": "AZE29"
+                },
+                {
+                    "name": "Qobustan",
+                    "capital": "Qobustan",
+                    "id": "AZE30"
+                },
+                {
+                    "name": "Quba",
+                    "capital": "Quba",
+                    "id": "AZE31"
+                },
+                {
+                    "name": "Qubadlı",
+                    "capital": "Qubadlı",
+                    "id": "AZE32"
+                },
+                {
+                    "name": "Qusar",
+                    "capital": "Qusar",
+                    "id": "AZE33"
+                },
+                {
+                    "name": "Saatlı",
+                    "capital": "Saatlı",
+                    "id": "AZE34"
+                },
+                {
+                    "name": "Sabirabad",
+                    "capital": "Sabirabad",
+                    "id": "AZE35"
+                },
+                {
+                    "name": "Salyan",
+                    "capital": "Salyan",
+                    "id": "AZE36"
+                },
+                {
+                    "name": "Şabran",
+                    "capital": "Şabran",
+                    "id": "AZE37"
+                },
+                {
+                    "name": "Şahbuz",
+                    "capital": "Şahbuz",
+                    "id": "AZE38"
+                },
+                {
+                    "name": "Şəki",
+                    "capital": "Şəki",
+                    "id": "AZE39"
+                },
+                {
+                    "name": "Şəmkir",
+                    "capital": "Şəmkir",
+                    "id": "AZE40"
+                },
+                {
+                    "name": "Şərur",
+                    "capital": "Şərur",
+                    "id": "AZE41"
+                },
+                {
+                    "name": "Tərtər",
+                    "capital": "Tərtər",
+                    "id": "AZE42"
+                },
+                {
+                    "name": "Ucar",
+                    "capital": "Ucar",
+                    "id": "AZE43"
+                },
+                {
+                    "name": "Yardımlı",
+                    "capital": "Yardımlı",
+                    "id": "AZE44"
+                },
+                {
+                    "name": "Yevlax",
+                    "capital": "Yevlax",
+                    "id": "AZE45"
+                },
+                {
+                    "name": "Zaqatala",
+                    "capital": "Zaqatala",
+                    "id": "AZE46"
+                },
+                {
+                    "name": "Zərdab",
+                    "capital": "Zərdab",
+                    "id": "AZE47"
+                },
+                {
+                    "name": "Xankəndi",
+                    "capital": "Xankəndi",
+                    "id": "AZE48"
+                },
+                {
+                    "name": "Xocavənd",
+                    "capital": "Xocavənd",
+                    "id": "AZE49"
+                },
+                {
+                    "name": "Xızı",
+                    "capital": "Xızı",
+                    "id": "AZE50"
+                },
+                {
+                    "name": "Yuxarı Qarabağ",
+                    "capital": "Yuxarı Qarabağ",
+                    "id": "AZE51"
+                },
+                {
+                    "name": "Şuşa",
+                    "capital": "Şuşa",
+                    "id": "AZE52"
+                },
+                {
+                    "name": "Ağdam",
+                    "capital": "Ağdam",
+                    "id": "AZE53"
+                }..
+                {
+                    "name": "Fuzuli",
+                    "capital": "Fuzuli",
+                    "id": "AZE54"
+                },
+                {
+                    "name": "Jabrayil",
+                    "capital": "Jabrayil",
+                    "id": "AZE55"
+                },
+                {
+                    "name": "Qubadli",
+                    "capital": "Qubadli",
+                    "id": "AZE56"
+                },
+                {
+                    "name": "Zangilan",
+                    "capital": "Zangilan",
+                    "id": "AZE57"
+                },
+                {
+                    "name": "Lachin",
+                    "capital": "Lachin",
+                    "id": "AZE58"
+                },
+                {
+                    "name": "Kalbajar",
+                    "capital": "Kalbajar",
+                    "id": "AZE59"
+                },
+                {
+                    "name": "Qarabağ",
+                    "capital": "Qarabağ",
+                    "id": "AZE60"
+                }
+            ]
+        }
+    ],
+    "europe": [
+        {
+            "name": "Albania",
+            "capital": "AL11",
+            "tag": "ALB",
+            "regions": [
+                {
+                    "name": "Berat",
+                    "capital": "Berat",
+                    "id": "AL01"
+                },
+                {
+                    "name": "Dibër",
+                    "capital": "Peshkopi",
+                    "id": "AL02"
+                },
+                {
+                    "name": "Durrës",
+                    "capital": "Durrës",
+                    "id": "AL03"
+                },
+                {
+                    "name": "Elbasan",
+                    "capital": "Elbasan",
+                    "id": "AL04"
+                },
+                {
+                    "name": "Fier",
+                    "capital": "Fier",
+                    "id": "AL05"
+                },
+                {
+                    "name": "Gjirokastër",
+                    "capital": "Gjirokastër",
+                    "id": "AL06"
+                },
+                {
+                    "name": "Korçë",
+                    "capital": "Korçë",
+                    "id": "AL07"
+                },
+                {
+                    "name": "Kukës",
+                    "capital": "Kukës",
+                    "id": "AL08"
+                },
+                {
+                    "name": "Lezhë",
+                    "capital": "Lezhë",
+                    "id": "AL09"
+                },
+                {
+                    "name": "Shkodër",
+                    "capital": "Shkodër",
+                    "id": "AL10"
+                },
+                {
+                    "name": "Tirana",
+                    "capital": "Tirana",
+                    "id": "AL11"
+                },
+                {
+                    "name": "Vlorë",
+                    "capital": "Vlorë",
+                    "id": "AL12"
+                }
+            ]
+        },
+        {
+            "name": "Andorra",
+            "capital": "AD02",
+            "tag": "AND",
+            "regions": [
+                {
+                    "name": "Canillo",
+                    "capital": "Canillo",
+                    "id": "AND01"
+                },
+                {
+                    "name": "Encamp",
+                    "capital": "Encamp",
+                    "id": "AND02"
+                },
+                {
+                    "name": "La Massana",
+                    "capital": "La Massana",
+                    "id": "AND03"
+                },
+                {
+                    "name": "Ordino",
+                    "capital": "Ordino",
+                    "id": "AND04"
+                },
+                {
+                    "name": "Sant Julià de Lòria",
+                    "capital": "Sant Julià de Lòria",
+                    "id": "AND05"
+                },
+                {
+                    "name": "Andorra la Vella",
+                    "capital": "Andorra la Vella",
+                    "id": "AD06"
+                },
+                {
+                    "name": "Escaldes-Engordany",
+                    "capital": "Escaldes-Engordany",
+                    "id": "AND07"
+                }
+            ]
+        }
+    ],
+    "north_america": [
+        {
+            "name": "Antigua and Barbuda",
+            "capital": "AN02",
+            "tag": "ATG",
+            "regions": [
+                {
+                    "name": "Barbuda",
+                    "capital": "Codrington",
+                    "id": "ATG01"
+                },
+                {
+                    "name": "Saint George",
+                    "capital": "Fitches Creek",
+                    "id": "ATG02"
+                },
+                {
+                    "name": "Saint John",
+                    "capital": "St. John's",
+                    "id": "ATG03"
+                },
+                {
+                    "name": "Saint Mary",
+                    "capital": "Old Road",
+                    "id": "ATG04"
+                },
+                {
+                    "name": "Saint Paul",
+                    "capital": "Falmouth",
+                    "id": "ATG05"
+                },
+                {
+                    "name": "Saint Peter",
+                    "capital": "Parham",
+                    "id": "ATG06"
+                },
+                {
+                    "name": "Saint Philip",
+                    "capital": "St. Philip's",
+                    "id": "ATG07"
+                }
+            ]
+        }
+    ],
+    "oceania": [
+        {
+            "name": "Australia",
+            "capital": "AUS01",
+            "tag": "AUS",
+            "regions": [
+                {
+                    "name": "Australian Capital Territory",
+                    "capital": "Canberra",
+                    "id": "AUS01"
+                },
+                {
+                    "name": "New South Wales",
+                    "capital": "Sydney",
+                    "id": "AUS02"
+                },
+                {
+                    "name": "Northern Territory",
+                    "capital": "Darwin",
+                    "id": "AUS03"
+                },
+                {
+                    "name": "Queensland",
+                    "capital": "Brisbane",
+                    "id": "AUS04"
+                },
+                {
+                    "name": "South Australia",
+                    "capital": "Adelaide",
+                    "id": "AUS05"
+                },
+                {
+                    "name": "Tasmania",
+                    "capital": "Hobart",
+                    "id": "AUS06"
+                },
+                {
+                    "name": "Victoria",
+                    "capital": "Melbourne",
+                    "id": "AUS07"
+                },
+                {
+                    "name": "Western Australia",
+                    "capital": "Perth",
+                    "id": "AUS08"
+                }
+            ]
+        }
+    ],
+    "south_america": [
+        {
+            "name": "Argentina",
+            "capital": "ARG24",
+            "tag": "ARG",
+            "regions": [
+                {
+                    "name": "Buenos Aires",
+                    "capital": "La Plata",
+                    "id": "ARG01"
+                },
+                {
+                    "name": "Catamarca",
+                    "capital": "San Fernando del Valle de Catamarca",
+                    "id": "ARG02"
+                },
+                {
+                    "name": "Chaco",
+                    "capital": "Resistencia",
+                    "id": "ARG03"
+                },
+                {
+                    "name": "Chubut",
+                    "capital": "Rawson",
+                    "id": "ARG04"
+                },
+                {
+                    "name": "Córdoba",
+                    "capital": "Córdoba",
+                    "id": "ARG05"
+                },
+                {
+                    "name": "Corrientes",
+                    "capital": "Corrientes",
+                    "id": "ARG06"
+                },
+                {
+                    "name": "Entre Ríos",
+                    "capital": "Paraná",
+                    "id": "ARG07"
+                },
+                {
+                    "name": "Formosa",
+                    "capital": "Formosa",
+                    "id": "ARG08"
+                },
+                {
+                    "name": "Jujuy",
+                    "capital": "San Salvador de Jujuy",
+                    "id": "ARG09"
+                },
+                {
+                    "name": "La Pampa",
+                    "capital": "Santa Rosa",
+                    "id": "ARG10"
+                },
+                {
+                    "name": "La Rioja",
+                    "capital": "La Rioja",
+                    "id": "ARG11"
+                },
+                {
+                    "name": "Mendoza",
+                    "capital": "Mendoza",
+                    "id": "ARG12"
+                },
+                {
+                    "name": "Misiones",
+                    "capital": "Posadas",
+                    "id": "ARG13"
+                },
+                {
+                    "name": "Neuquén",
+                    "capital": "Neuquén",
+                    "id": "ARG14"
+                },
+                {
+                    "name": "Rio Negro",
+                    "capital": "Viedma",
+                    "id": "ARG15"
+                },
+                {
+                    "name": "Salta",
+                    "capital": "Salta",
+                    "id": "ARG16"
+                },
+                {
+                    "name": "San Juan",
+                    "capital": "San Juan",
+                    "id": "ARG17"
+                },
+                {
+                    "name": "San Luis",
+                    "capital": "San Luis",
+                    "id": "ARG18"
+                },
+                {
+                    "name": "Santa Cruz",
+                    "capital": "Río Gallegos",
+                    "id": "ARG19"
+                },
+                {
+                    "name": "Santa Fe",
+                    "capital": "Santa Fe",
+                    "id": "ARG20"
+                },
+                {
+                    "name": "Santiago del Estero",
+                    "capital": "Santiago del Estero",
+                    "id": "ARG21"
+                },
+                {
+                    "name": "Tierra del Fuego",
+                    "capital": "Ushuaia",
+                    "id": "ARG22"
+                },
+                {
+                    "name": "Tucumán",
+                    "capital": "San Miguel de Tucumán",
+                    "id": "ARG23"
+                }
+            ]
+        }
+    ]
+}

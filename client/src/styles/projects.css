@@ -1,0 +1,63 @@
+.projects{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-items: center;
+    justify-content: center;
+}
+
+.projects > div{
+    display: flex;
+    flex-direction: column;
+    margin: 5%;
+    text-align: center;
+    width: 40%;
+    border: 2px solid var(--foreground);
+    border-radius: 25pt;
+    align-items: center;
+    align-content: center;
+    margin-bottom: 0;
+
+}
+
+.order{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    justify-items: center;
+    justify-content: center;
+}
+
+.orderOptions{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    flex-direction: row;
+    width: 100%;
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+
+.orderOptions > p{
+    justify-self: left;
+    margin: 0;
+}
+
+.orderButton{
+    justify-self: right;
+    border: 1px solid var(--foreground);
+    background: var(--primary-color);
+    color: var(--foreground);
+    border-radius: 25pt;
+    margin-right: 20px;
+    padding: 5px;
+}
+
+.orderButton:hover{
+    background-color: var(--secondary-color);
+    color: whitesmoke;
+}
+
+.orderButton:focus{
+    background-color: var(--secondary-color);
+    color: whitesmoke;
+}
